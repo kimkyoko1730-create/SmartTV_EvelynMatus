@@ -56,7 +56,7 @@ class MainFragment: BrowseSupportFragment() {
         videosCat3.addAll(0, listOf(
             Video("Descendants of the Sun", "Sub 4.1", R.mipmap.desendientes, "Una grabacion de una confesión muy linda.", R.raw.sun),
             Video("La Gloria", "Sub 4.2", R.mipmap.gloria1, "Momento mas esperado y caotico.", R.raw.gloria),
-            Video("Jerarquía", "Sub 4.3", R.mipmap.jerarquia, "Estudiante de elite emiten una gerarquia muy interesante.", R.raw.jera),
+            Video("Jerarquía", "Sub 4.3", R.mipmap.jerarquia, "Estudiante de elite emiten una jerarquia muy interesante.", R.raw.jera),
             Video("My Name", "Sub 4.4", R.mipmap.name, "Un asesinato y una venganza muy sangrienta.", R.raw.name),
             Video("The Uncanny Counter", "Sub 4.5", R.mipmap.the, "Casadores de demonios o espiritus.", R.raw.the)
         ))
